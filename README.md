@@ -2,6 +2,10 @@
 
 # Laravel Rust Quebec
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-quebec?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 (Act respecting the protection of personal information in the private sector) core for [Laravel for Rust](https://laravel.com/rust): personal and sensitive information (s. 2 and 12), information communicated outside Quebec (s. 17) and information collected with technology that identifies, locates or profiles the person (s. 8.1), typed on each column, on top of the [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) engine (inventory, export, anonymization, retention, audit log, consent ledger, k-anonymity).
 
 Rust port of [jeffersongoncalves/laravel-quebec](https://github.com/jeffersongoncalves/laravel-quebec).
