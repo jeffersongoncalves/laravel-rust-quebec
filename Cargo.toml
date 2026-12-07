@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-quebec"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Quebec Law 25 (private sector privacy act) core for Laravel for Rust: personal and sensitive information, communications outside Quebec and profiling flagged on each column of the privacy engine"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec"
+keywords = ["laravel", "privacy", "quebec", "law-25", "loi-25"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
