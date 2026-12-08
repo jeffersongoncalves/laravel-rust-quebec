@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-quebec](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-quebec = "0.1"
+jeffersongoncalves-laravel-rust-quebec = "0.1"
 ```
 
 Register `QuebecServiceProvider` instead of `PrivacyServiceProvider`: it is the same provider (models, purposes, the `privacy_*` migrations and `privacy:*` commands), keyed with `QUEBEC_HASH_KEY`.
